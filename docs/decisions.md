@@ -13,7 +13,7 @@ Statuts : `En vigueur` · `À valider` · `Reportée` · `Remplacée par D-xxx`
 
 ## D-002 — Axe Z à 3 moteurs indépendants, tiges d'acier lisses de 12 mm
 
-- **Statut** : En vigueur
+- **Statut** : En vigueur pour les 3 moteurs indépendants ; guidage par tiges lisses de 12 mm : Remplacée par D-014
 - **Date** : avant septembre 2026
 - **Pourquoi** : trois moteurs permettent le nivellement automatique (`Z_TILT_ADJUST`) ; les tiges de 12 mm sont le guidage économique retenu.
 - **Cartes** : #4, #5, #7, #22
@@ -94,3 +94,10 @@ Statuts : `En vigueur` · `À valider` · `Reportée` · `Remplacée par D-xxx`
 - **Date** : 2026-12-26
 - **Pourquoi** : une seule source, lisible et modifiable par Olivier, par le clavardage Claude et par Claude Code. Les 28 issues existantes sont conservées telles quelles.
 - **Cartes** : #28
+
+## D-014 — Axe Z guidé par 3 rails MGN9H, sans tige lisse
+
+- **Statut** : En vigueur (remplace seulement le guidage par tiges lisses de 12 mm de D-002)
+- **Date** : 2026-12-26
+- **Pourquoi** : Olivier a déjà 6 rails MGN9H, donc 3 pour X/Y et 3 pour Z. Les vis T8 déplacent le plateau, les rails le guident. Rails de 300 mm et chariots MGN9H (longs) confirmés par Olivier. À concevoir : attache des chariots au plateau.
+- **Cartes** : #5

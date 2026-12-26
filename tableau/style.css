@@ -98,3 +98,32 @@ textarea { width: 100%; resize: vertical; }
   .colonnes { scroll-snap-type: x mandatory; }
 }
 .decision p::first-letter { text-transform: uppercase; }
+
+/* Maquette 3D */
+.maquette { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
+.maquette-vue { background: var(--carte); border-radius: 10px; padding: 12px; }
+.maquette-vue canvas { display: block; width: 100%; height: clamp(360px, calc(100dvh - 220px), 820px); touch-action: none; cursor: grab; border-radius: 6px; }
+.maquette-vue canvas:active { cursor: grabbing; }
+.maquette-outils { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.maquette-outils button { border: 1px solid var(--trait); background: var(--carte); border-radius: 6px; padding: 7px 12px; cursor: pointer; font-weight: 600; }
+.maquette-outils button:hover { border-color: var(--doux); }
+.maquette-outils label { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.maquette-outils input { accent-color: var(--accent); }
+.maquette-panneau { display: grid; gap: 14px; }
+#maquette-fiche { background: var(--carte); border-radius: 10px; padding: 14px 16px; }
+#maquette-fiche h2 { margin: 0 0 6px; font-size: 17px; }
+#maquette-fiche p { margin: 6px 0; }
+.avis { background: var(--alerte-fond); border-radius: 6px; padding: 6px 10px; }
+#maquette-liste fieldset { border: 0; margin: 0 0 12px; padding: 0; }
+#maquette-liste legend { font-weight: 700; padding: 0; margin-bottom: 4px; }
+#maquette-liste input { accent-color: var(--accent); }
+.module { display: flex; align-items: center; gap: 6px; }
+.module button { flex: 1; display: flex; align-items: center; gap: 8px; text-align: left; border: 0; background: none; border-radius: 6px; padding: 6px 8px; cursor: pointer; }
+.module button:hover { background: var(--colonne); }
+.module button[aria-pressed="true"] { background: var(--carte); font-weight: 700; }
+.pastille { flex: none; width: 14px; height: 14px; border-radius: 4px; }
+@media (max-width: 900px) {
+  .maquette { grid-template-columns: minmax(0, 1fr); }
+  .maquette-vue canvas { height: 56dvh; }
+}
+@media (max-width: 520px) { nav { flex-wrap: wrap; } }

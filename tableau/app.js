@@ -251,7 +251,10 @@
             : el("span", { class: "sans-image" }, "Pas d'aperçu"),
           el("span", { class: "titre" }, p.nom), el("span", { class: "pied" }, p.type)))))));
   }
-  const sections = { tableau: null, decisions, pieces };
+  // La carte s'ouvre par-dessus la maquette si GitHub l'a déjà fournie, sinon sur GitHub.
+  const ouvrirCarte = (n) => (issues.some((x) => x.number === n) ? ouvrir(n) : window.open(WEB + "/issues/" + n, "_blank", "noopener"));
+  const maquette = () => Maquette.charger({ el, ouvrirCarte });
+  const sections = { tableau: null, maquette, decisions, pieces };
   async function montrer(nom) {
     for (const s of Object.keys(sections)) {
       $("vue-" + s).hidden = s !== nom;
@@ -315,4 +318,5 @@
   });
   etatConnexion();
   charger();
+  if (location.hash === "#maquette") montrer("maquette");
 })();
