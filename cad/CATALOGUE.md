@@ -3,6 +3,13 @@
 > Généré par `python outils/apercus_solidworks.py`. Ne pas modifier à la main.
 
 
+## DuenderMG/Custom/Axe-Z
+
+| Aperçu | Nom | Type |
+|---|---|---|
+| <img src="apercus/DuenderMG/Custom/Axe-Z/bloc-essai-roulement-12.SLDPRT.png" width="200"> | [bloc-essai-roulement-12](DuenderMG/Custom/Axe-Z/bloc-essai-roulement-12.SLDPRT) | Pièce |
+| <img src="apercus/DuenderMG/Custom/Axe-Z/tige-lisse-12x300.SLDPRT.png" width="200"> | [tige-lisse-12x300](DuenderMG/Custom/Axe-Z/tige-lisse-12x300.SLDPRT) | Pièce |
+
 ## DuenderMG/Custom/electronics
 
 | Aperçu | Nom | Type |

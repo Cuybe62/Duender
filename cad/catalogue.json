@@ -1,5 +1,19 @@
 [
   {
+    "nom": "bloc-essai-roulement-12",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Axe-Z",
+    "fichier": "cad/DuenderMG/Custom/Axe-Z/bloc-essai-roulement-12.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Axe-Z/bloc-essai-roulement-12.SLDPRT.png"
+  },
+  {
+    "nom": "tige-lisse-12x300",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Axe-Z",
+    "fichier": "cad/DuenderMG/Custom/Axe-Z/tige-lisse-12x300.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Axe-Z/tige-lisse-12x300.SLDPRT.png"
+  },
+  {
     "nom": "Assamblage",
     "type": "Assemblage",
     "dossier": "DuenderMG/Custom/electronics",
