@@ -1,0 +1,188 @@
+{
+  "maj": "2026-12-26",
+  "unite": "mm",
+  "axes": "X = gauche-droite, Y = hauteur, Z = profondeur (0 = avant, négatif = arrière). Même origine que cad/DuenderMG/Duender.SLDASM.",
+  "etats": {
+    "modelise": "Modélisé en CAO",
+    "prevu": "Prévu (V1)",
+    "idee": "Idée (après la V1)"
+  },
+  "modules": [
+    {
+      "id": "cadre", "nom": "Cadre", "etat": "modelise", "couleur": "#3f474d",
+      "description": "Profilés d'aluminium récupérés des deux Ender-3, avec équerres inférieures imprimées aux quatre coins.",
+      "cartes": [4, 26, 31], "decisions": [], "cad": "10-Cadre", "eclate": [0, 0, 0],
+      "formes": [
+        { "nom": "Base avant 4040", "de": [-145, 0, -40], "a": [145, 40, 0] },
+        { "nom": "Base arrière 4040", "de": [-145, 0, -330], "a": [145, 40, -290] },
+        { "nom": "Base gauche 4040", "de": [-185, 0, -310], "a": [-145, 40, -20] },
+        { "nom": "Base droite 4040", "de": [145, 0, -310], "a": [185, 40, -20] },
+        { "nom": "Montant avant gauche", "de": [-185, 0, -20], "a": [-145, 400, 0] },
+        { "nom": "Montant avant droit", "de": [145, 0, -20], "a": [185, 400, 0] },
+        { "nom": "Montant arrière gauche", "de": [-185, 0, -330], "a": [-145, 400, -310] },
+        { "nom": "Montant arrière droit", "de": [145, 0, -330], "a": [185, 400, -310] },
+        { "nom": "Profilé Y gauche", "de": [-185, 400, -330], "a": [-165, 440, 0] },
+        { "nom": "Profilé Y droit", "de": [165, 400, -330], "a": [185, 440, 0] },
+        { "nom": "Traverse arrière", "de": [-165, 380, -350], "a": [165, 400, -330] },
+        { "nom": "Équerre avant gauche", "de": [-192, 0, -80], "a": [-185, 80, 7], "couleur": "#8d979e" },
+        { "nom": "Équerre avant droite", "de": [185, 0, -80], "a": [192, 80, 7], "couleur": "#8d979e" },
+        { "nom": "Équerre arrière gauche", "de": [-192, 0, -337], "a": [-185, 80, -250], "couleur": "#8d979e" },
+        { "nom": "Équerre arrière droite", "de": [185, 0, -337], "a": [192, 80, -250], "couleur": "#8d979e" }
+      ]
+    },
+    {
+      "id": "axe-z", "nom": "Axe Z : 3 moteurs et 3 vis", "etat": "modelise", "couleur": "#7a4fa3",
+      "description": "Trois moteurs indépendants (z0, z1, z2) pour niveler le plateau automatiquement. La correspondance entre z0/z1/z2 et les vis gauche, droite et arrière est à confirmer (Q-12), comme le pas des vis.",
+      "cartes": [1, 4, 7, 36], "decisions": ["D-002", "D-009"], "cad": "20-Axe-Z", "eclate": [0, -140, 0],
+      "formes": [
+        { "nom": "Moteur Z gauche", "de": [-145, 0, -103], "a": [-103, 45, -61] },
+        { "nom": "Moteur Z droit", "de": [103, 0, -103], "a": [145, 45, -61] },
+        { "nom": "Moteur Z arrière", "de": [-37, 0, -290], "a": [5, 45, -248] },
+        { "nom": "Vis Z gauche", "type": "cylindre", "axe": "y", "centre": [-124, 234, -82], "rayon": 4, "longueur": 370, "couleur": "#c3c9cd" },
+        { "nom": "Vis Z droite", "type": "cylindre", "axe": "y", "centre": [124, 234, -82], "rayon": 4, "longueur": 370, "couleur": "#c3c9cd" },
+        { "nom": "Vis Z arrière", "type": "cylindre", "axe": "y", "centre": [-16, 234, -269], "rayon": 4, "longueur": 370, "couleur": "#c3c9cd" },
+        { "nom": "Montant Z gauche", "de": [-185, 55, -92], "a": [-165, 400, -72], "couleur": "#565f66" },
+        { "nom": "Montant Z droit", "de": [165, 55, -92], "a": [185, 400, -72], "couleur": "#565f66" },
+        { "nom": "Montant Z arrière", "de": [-26, 55, -330], "a": [-6, 400, -310], "couleur": "#565f66" }
+      ]
+    },
+    {
+      "id": "guides-z", "nom": "Guidage Z : rails MGN9H", "etat": "prevu", "couleur": "#b58ad6",
+      "description": "Trois rails MGN9H, un par vis (D-014) ; les vis T8 déplacent le plateau, les rails le guident. Longueur de 300 mm confirmée, hauteur provisoire. Attache entre les chariots et le plateau à adapter : les pièces actuelles sont prévues pour des MGN12H.",
+      "cartes": [5], "decisions": ["D-002", "D-014"], "cad": "20-Axe-Z", "positionIllustrative": true, "eclate": [0, -140, 0],
+      "formes": [
+        { "nom": "Rail Z gauche", "de": [-165, 100, -87], "a": [-159, 400, -78], "couleur": "#c3c9cd" },
+        { "nom": "Rail Z droit", "de": [159, 100, -86], "a": [165, 400, -77], "couleur": "#c3c9cd" },
+        { "nom": "Rail Z arrière", "de": [-20, 100, -310], "a": [-11, 400, -304], "couleur": "#c3c9cd" },
+        { "nom": "Chariot Z gauche", "de": [-163, 353, -92], "a": [-155, 394, -72] },
+        { "nom": "Chariot Z droit", "de": [155, 353, -92], "a": [163, 394, -72] },
+        { "nom": "Chariot Z arrière", "de": [-26, 353, -308], "a": [-6, 394, -300] }
+      ]
+    },
+    {
+      "id": "plateau", "nom": "Plateau chauffant", "etat": "modelise", "couleur": "#c2553f",
+      "description": "Plateau de 235 × 235 mm sur trois points d'appui. Le chauffage reste coupé tant que l'alimentation et les protections (#23) ne sont pas réglées.",
+      "cartes": [5, 23], "decisions": [], "cad": "20-Axe-Z", "eclate": [0, -60, 0],
+      "formes": [
+        { "nom": "Plaque support", "de": [-102, 407, -230], "a": [88, 411, -40], "couleur": "#9aa3a9" },
+        { "nom": "Plateau et surface", "de": [-125, 421, -252], "a": [110, 425, -17] }
+      ]
+    },
+    {
+      "id": "axes-xy", "nom": "Axes X/Y (CoreXY)", "etat": "modelise", "couleur": "#2f62b5",
+      "description": "Poutre X sur rails MGN9H, deux moteurs à l'arrière, deux courroies croisées, tendeurs à l'avant.",
+      "cartes": [10, 26], "decisions": ["D-001"], "cad": "30-Axes-XY", "eclate": [0, 90, 0],
+      "formes": [
+        { "nom": "Rail Y gauche", "de": [-180, 440, -302], "a": [-171, 447, -2], "couleur": "#c3c9cd" },
+        { "nom": "Rail Y droit", "de": [171, 440, -302], "a": [180, 447, -2], "couleur": "#c3c9cd" },
+        { "nom": "Support X gauche", "de": [-185, 450, -270], "a": [-131, 481, -223] },
+        { "nom": "Support X droit", "de": [133, 450, -270], "a": [187, 481, -223] },
+        { "nom": "Poutre X", "de": [-131, 455, -266], "a": [133, 475, -246], "couleur": "#3f474d" },
+        { "nom": "Rail X", "de": [-131, 460, -246], "a": [133, 469, -240], "couleur": "#c3c9cd" },
+        { "nom": "Chariot X", "de": [-26, 455, -245], "a": [15, 475, -237], "couleur": "#4a9b5b" },
+        { "nom": "Moteur A et support", "de": [-187, 380, -377], "a": [-116, 482, -331] },
+        { "nom": "Moteur B et support", "de": [116, 380, -377], "a": [187, 482, -331] },
+        { "nom": "Tendeur gauche", "de": [-185, 401, 0], "a": [-156, 478, 77] },
+        { "nom": "Tendeur droit", "de": [158, 401, 0], "a": [187, 487, 77] },
+        { "nom": "Courroie gauche", "de": [-164, 458, -331], "a": [-161, 474, 20], "couleur": "#d98a1f" },
+        { "nom": "Courroie droite", "de": [162, 458, -331], "a": [165, 474, 20], "couleur": "#d98a1f" },
+        { "nom": "Courroie arrière", "de": [-116, 458, -364], "a": [116, 474, -361], "couleur": "#d98a1f" }
+      ]
+    },
+    {
+      "id": "tete", "nom": "Tête d'impression", "etat": "modelise", "couleur": "#1f8a86",
+      "description": "Extrudeur Sherpa Mini et hotend haut débit, refroidis par deux ventilateurs. Modèle exact du hotend à confirmer.",
+      "cartes": [10, 25], "decisions": ["D-004", "D-005"], "cad": "40-Tete", "eclate": [0, 190, 40],
+      "formes": [
+        { "nom": "Corps et ventilateurs", "de": [-33, 425, -236], "a": [23, 483, -184] },
+        { "nom": "Extrudeur Sherpa Mini", "de": [-31, 483, -259], "a": [31, 548, -196], "couleur": "#2aa7a2" },
+        { "nom": "Buse", "type": "cylindre", "axe": "y", "centre": [-5, 420, -205], "rayon": 5, "longueur": 10, "couleur": "#c99a3b" }
+      ]
+    },
+    {
+      "id": "sonde", "nom": "Sonde BTT Eddy", "etat": "modelise", "couleur": "#e0a100",
+      "description": "Mesure le plan du plateau pour Z_TILT_ADJUST et le maillage. Branchement à confirmer (Q-08).",
+      "cartes": [22], "decisions": ["D-003"], "cad": "40-Tete", "eclate": [0, 150, 0],
+      "formes": [
+        { "nom": "Sonde", "de": [-28, 417, -255], "a": [-10, 451, -237] }
+      ]
+    },
+    {
+      "id": "enceinte", "nom": "Panneaux et cadres d'enceinte", "etat": "modelise", "couleur": "#6fa8c9", "transparent": true,
+      "description": "Panneaux latéraux et plancher en plexiglas, tenus par les cadres imprimés du dossier Custom/Frame.",
+      "cartes": [12], "decisions": ["D-006"], "cad": "60-Enceinte", "eclate": [0, 0, 0],
+      "formes": [
+        { "nom": "Panneau gauche", "de": [-188, 80, -317], "a": [-185, 385, -12], "eclate": [-140, 0, 0] },
+        { "nom": "Panneau droit", "de": [185, 80, -317], "a": [188, 385, -12], "eclate": [140, 0, 0] },
+        { "nom": "Plancher", "de": [-152, 49, -307], "a": [152, 52, -12], "eclate": [0, -30, 0] }
+      ]
+    },
+    {
+      "id": "enceinte-reste", "nom": "Porte, dos et toit", "etat": "prevu", "couleur": "#9cc7de", "transparent": true,
+      "description": "À concevoir pour fermer la chambre à environ 65 °C, avec coupure thermique indépendante. Dimensions illustratives.",
+      "cartes": [12, 13], "decisions": ["D-006"], "cad": null, "positionIllustrative": true, "eclate": [0, 0, 0],
+      "formes": [
+        { "nom": "Porte avant", "de": [-190, 0, 102], "a": [190, 580, 105], "eclate": [0, 0, 160] },
+        { "nom": "Panneau arrière", "de": [-190, 0, -388], "a": [190, 580, -385], "eclate": [0, 0, -60] },
+        { "nom": "Toit", "de": [-190, 580, -388], "a": [190, 583, 105], "eclate": [0, 260, 0] }
+      ]
+    },
+    {
+      "id": "electronique", "nom": "Électronique", "etat": "prevu", "couleur": "#2e8b57",
+      "description": "Compartiment hors de la chambre chaude. Le Beelink (hôte) et la carte Ender-3 (zboard) fonctionnent déjà ; la carte MKS (main) et l'alimentation 24 V restent à définir. Emplacement illustratif : derrière la machine.",
+      "cartes": [23, 24, 33, 38], "decisions": ["D-007", "D-008", "D-009", "D-011"], "cad": "Custom/electronics", "positionIllustrative": true, "eclate": [0, 0, -190],
+      "formes": [
+        { "nom": "Rail DIN", "de": [-175, 235, -400], "a": [175, 270, -393], "couleur": "#c3c9cd" },
+        { "nom": "Beelink BT4", "de": [-165, 195, -430], "a": [-45, 315, -401] },
+        { "nom": "Carte Ender-3 (zboard)", "de": [-25, 205, -420], "a": [70, 305, -401], "couleur": "#3aa76d" },
+        { "nom": "Carte MKS (main)", "de": [85, 205, -420], "a": [180, 305, -401], "couleur": "#7cc79c" },
+        { "nom": "Alimentation 24 V", "de": [-105, 40, -440], "a": [110, 155, -393], "couleur": "#d0703c" }
+      ]
+    },
+    {
+      "id": "filtration", "nom": "Filtration recirculée", "etat": "prevu", "couleur": "#8aa35a",
+      "description": "Cartouche HEPA et charbon actif, facile à remplacer. Emplacement illustratif.",
+      "cartes": [14], "decisions": [], "cad": null, "positionIllustrative": true, "eclate": [0, -40, 0],
+      "formes": [
+        { "nom": "Cartouche", "de": [30, 55, -300], "a": [140, 125, -220] }
+      ]
+    },
+    {
+      "id": "medusa", "nom": "MedusaHC : changeur d'outils", "etat": "idee", "couleur": "#8a8f3c",
+      "description": "Cinq stations à l'avant. En option après la V1, même si la CAO le contient déjà.",
+      "cartes": [30], "decisions": [], "cad": "50-MedusaHC", "eclate": [0, 0, 170],
+      "formes": [
+        { "nom": "Traverse", "de": [-174, 436, 52], "a": [176, 456, 72], "couleur": "#3f474d" },
+        { "nom": "Station 1", "de": [-143, 290, -3], "a": [-88, 395, 49] },
+        { "nom": "Station 2", "de": [-85, 290, -3], "a": [-30, 395, 49] },
+        { "nom": "Station 3", "de": [-27, 290, -3], "a": [28, 395, 49] },
+        { "nom": "Station 4", "de": [31, 290, -3], "a": [86, 395, 49] },
+        { "nom": "Station 5", "de": [89, 290, -3], "a": [144, 395, 49] },
+        { "nom": "Outil 1", "de": [-128, 415, 5], "a": [-95, 540, 50], "couleur": "#b3b86a" },
+        { "nom": "Outil 2", "de": [-70, 415, 5], "a": [-37, 540, 50], "couleur": "#b3b86a" },
+        { "nom": "Outil 3", "de": [-6, 415, 5], "a": [27, 540, 50], "couleur": "#b3b86a" },
+        { "nom": "Outil 5", "de": [110, 415, 5], "a": [143, 540, 50], "couleur": "#b3b86a" }
+      ]
+    },
+    {
+      "id": "camera", "nom": "Caméra et éclairage", "etat": "idee", "couleur": "#c44f8a",
+      "description": "Vue fixe de la buse et du plateau, éventuellement avec détection des échecs. Emplacement illustratif.",
+      "cartes": [8, 9], "decisions": [], "cad": null, "positionIllustrative": true, "eclate": [0, 120, 60],
+      "formes": [
+        { "nom": "Caméra", "de": [-180, 535, 70], "a": [-150, 565, 95] }
+      ]
+    },
+    {
+      "id": "ams", "nom": "AMS : multimatériau", "etat": "idee", "couleur": "#b06a2c",
+      "description": "Sélection et chargement de plusieurs filaments, avec coupe-filament et suivi des bobines. Emplacement illustratif.",
+      "cartes": [2, 16, 17, 19], "decisions": [], "cad": null, "positionIllustrative": true, "eclate": [0, 330, 0],
+      "formes": [
+        { "nom": "Boîtier AMS", "de": [-160, 590, -330], "a": [160, 640, -130] },
+        { "nom": "Bobine 1", "type": "cylindre", "axe": "x", "centre": [-112, 720, -230], "rayon": 80, "longueur": 55, "couleur": "#d9925a" },
+        { "nom": "Bobine 2", "type": "cylindre", "axe": "x", "centre": [-37, 720, -230], "rayon": 80, "longueur": 55, "couleur": "#6fa8c9" },
+        { "nom": "Bobine 3", "type": "cylindre", "axe": "x", "centre": [38, 720, -230], "rayon": 80, "longueur": 55, "couleur": "#9dbb5e" },
+        { "nom": "Bobine 4", "type": "cylindre", "axe": "x", "centre": [113, 720, -230], "rayon": 80, "longueur": 55, "couleur": "#c9c9c9" }
+      ]
+    }
+  ]
+}

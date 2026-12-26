@@ -5,6 +5,7 @@ Deux Creality Ender-3 V1 transformées en une imprimante 3D CoreXY modulaire, r�
 | Je veux… | C'est ici |
 |---|---|
 | Voir et déplacer les tâches, idées et questions | [Tableau](https://cuybe62.github.io/Duender/) · [liste brute](https://github.com/Cuybe62/Duender/issues) |
+| Voir la maquette 3D de l'imprimante | [Maquette](https://cuybe62.github.io/Duender/#maquette) · [la faire évoluer](tableau/README.md) |
 | Savoir ce qui est décidé et pourquoi | [docs/decisions.md](docs/decisions.md) |
 | Voir les pièces SolidWorks en images | [cad/CATALOGUE.md](cad/CATALOGUE.md) |
 | Ajouter une pièce ou un assemblage | [cad/README.md](cad/README.md) |

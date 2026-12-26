@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src https: data:; connect-src https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src https: data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>DUENDER — Tableau</title>
 <link rel="stylesheet" href="style.css">
@@ -13,6 +13,7 @@
   <h1>DUENDER</h1>
   <nav role="tablist" aria-label="Sections">
     <button role="tab" id="onglet-tableau" aria-controls="vue-tableau" aria-selected="true">Tableau</button>
+    <button role="tab" id="onglet-maquette" aria-controls="vue-maquette" aria-selected="false">Maquette</button>
     <button role="tab" id="onglet-decisions" aria-controls="vue-decisions" aria-selected="false">Décisions</button>
     <button role="tab" id="onglet-pieces" aria-controls="vue-pieces" aria-selected="false">Pièces</button>
   </nav>
@@ -26,6 +27,22 @@
 <p id="message" role="status" hidden></p>
 <main>
   <section id="vue-tableau" role="tabpanel" aria-labelledby="onglet-tableau"><div id="colonnes" class="colonnes"></div></section>
+  <section id="vue-maquette" role="tabpanel" aria-labelledby="onglet-maquette" hidden>
+    <div class="maquette">
+      <div class="maquette-vue">
+        <div class="maquette-outils">
+          <button data-vue="iso">3D</button><button data-vue="face">Face</button><button data-vue="cote">Côté</button><button data-vue="dessus">Dessus</button>
+          <label>Éclater <input type="range" id="maquette-ecart" min="0" max="100" value="0"></label>
+        </div>
+        <canvas id="maquette-toile" tabindex="0" aria-label="Maquette 3D de l'imprimante. Flèches pour tourner, plus et moins pour zoomer."></canvas>
+        <p class="quand">Maquette simplifiée : volumes approximatifs, pas des cotes de fabrication. <span id="maquette-date"></span></p>
+      </div>
+      <div class="maquette-panneau">
+        <div id="maquette-fiche" aria-live="polite"></div>
+        <div id="maquette-liste"></div>
+      </div>
+    </div>
+  </section>
   <section id="vue-decisions" role="tabpanel" aria-labelledby="onglet-decisions" hidden><div id="decisions" class="grille"></div></section>
   <section id="vue-pieces" role="tabpanel" aria-labelledby="onglet-pieces" hidden><div id="pieces"></div></section>
 </main>
@@ -67,6 +84,7 @@
   </form>
 </dialog>
 <script src="coeur.js"></script>
+<script src="maquette.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

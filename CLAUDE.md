@@ -17,7 +17,8 @@ Imprimante 3D CoreXY faite de deux Ender-3 V1. Propriétaire : Olivier. Répondr
 | Décision prise par Olivier | `docs/decisions.md` |
 | Câblage, broches | `docs/connexions.md` (schéma, tableaux **et** journal) |
 | Config et scripts Klipper | `codes/klipper/` (sur le Beelink : `~/duender-klipper`) |
-| Pièces et assemblages SolidWorks | `cad/DuenderMG/Custom/<sous-ensemble>/` |
+| Pièces et assemblages SolidWorks | `cad/DuenderMG/Custom/<sous-ensemble>/` ; organisation et règles : `cad/README.md` |
+| Maquette 3D simplifiée | `tableau/maquette.json` (mode d'emploi : `tableau/README.md`) |
 | Fichiers à imprimer, STEP | `stl/<sous-ensemble>/` |
 | Achats, coûts | `BOM/` |
 | Résumé d'une séance | `docs/journal/AAAA-MM-JJ-sujet.md` |
@@ -61,3 +62,4 @@ Seulement ce qu'**Olivier** a tranché. Une suggestion de Claude qu'il n'a pas c
 - **Dépôt public** : aucun mot de passe, jeton, clé, IP ni adresse. Aucun modèle de tiers sans licence vérifiée (voir `.gitignore`).
 - Texte (`docs/`, `BOM/`) : commit direct sur `main`. Config Klipper, scripts et CAO : branche puis pull request.
 - Après un changement dans `cad/` : `python outils/apercus_solidworks.py`.
+- Fonctionnalité ajoutée, décidée ou modélisée : mettre à jour `tableau/maquette.json` dans la même branche.
