@@ -90,7 +90,7 @@ Statuts : `En vigueur` · `À valider` · `Reportée` · `Remplacée par D-xxx`
 
 ## D-013 — Les cartes sont des issues GitHub, les décisions et fichiers sont dans Git
 
-- **Statut** : À valider
+- **Statut** : En vigueur
 - **Date** : 2026-12-26
 - **Pourquoi** : une seule source, lisible et modifiable par Olivier, par le clavardage Claude et par Claude Code. Les 28 issues existantes sont conservées telles quelles.
 - **Cartes** : #28
