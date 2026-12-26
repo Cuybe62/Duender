@@ -1,0 +1,48 @@
+# =====================================================================
+#  PHASE 2 (EXEMPLE — pas encore actif) — Axe Z réel à 3 moteurs
+#  À activer quand : carte principale (MKS) branchée, CoreXY défini,
+#  BTT Eddy installé. Renommer en .cfg, retirer z-test-manual.cfg et
+#  z-test.cfg de printer.cfg, et passer [printer] en kinematics: corexy.
+#
+#  Valeurs marquées ??? = à mesurer sur la machine réelle.
+# =====================================================================
+
+[stepper_z]                  # prise Z de la carte Ender
+step_pin: zboard:PB3
+dir_pin: zboard:PB2
+enable_pin: !zboard:PA5
+microsteps: 16
+rotation_distance: 8
+endstop_pin: probe:z_virtual_endstop   # BTT Eddy (section [probe_eddy_current] ailleurs)
+position_min: -2
+position_max: 250            # ??? course Z réelle
+homing_speed: 8
+
+[stepper_z1]                 # prise X de la carte Ender
+step_pin: zboard:PD7
+dir_pin: !zboard:PC5
+enable_pin: !zboard:PD6
+microsteps: 16
+rotation_distance: 8
+
+[stepper_z2]                 # prise Y de la carte Ender
+step_pin: zboard:PC6
+dir_pin: !zboard:PC7
+enable_pin: !zboard:PD6
+microsteps: 16
+rotation_distance: 8
+
+# Mise à niveau du lit par les 3 moteurs indépendants
+[z_tilt]
+z_positions:                 # ??? position XY de chaque vis (dans l'ordre z, z1, z2)
+  -10, 10
+  117, 245
+  245, 10
+points:                      # ??? points de palpage près de chaque vis
+  20, 20
+  117, 200
+  215, 20
+speed: 150
+horizontal_move_z: 5
+retries: 5
+retry_tolerance: 0.0075

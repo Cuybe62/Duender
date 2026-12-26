@@ -1,0 +1,121 @@
+[
+  {
+    "nom": "Assamblage",
+    "type": "Assemblage",
+    "dossier": "DuenderMG/Custom/electronics",
+    "fichier": "cad/DuenderMG/Custom/electronics/Assamblage.SLDASM",
+    "apercu": "cad/apercus/DuenderMG/Custom/electronics/Assamblage.SLDASM.png"
+  },
+  {
+    "nom": "beelink_bt4_pcb_trous",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/electronics",
+    "fichier": "cad/DuenderMG/Custom/electronics/beelink_bt4_pcb_trous.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/electronics/beelink_bt4_pcb_trous.SLDPRT.png"
+  },
+  {
+    "nom": "dinrail",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/electronics",
+    "fichier": "cad/DuenderMG/Custom/electronics/dinrail.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/electronics/dinrail.SLDPRT.png"
+  },
+  {
+    "nom": "duender-lower-outside-bracket",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/duender-lower-outside-bracket.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/duender-lower-outside-bracket.SLDPRT.png"
+  },
+  {
+    "nom": "duender-lower-outside-bracketV2",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/duender-lower-outside-bracketV2.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/duender-lower-outside-bracketV2.SLDPRT.png"
+  },
+  {
+    "nom": "Frame",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/Frame.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/Frame.SLDPRT.png"
+  },
+  {
+    "nom": "FramePlexiglass3",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/FramePlexiglass3.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/FramePlexiglass3.SLDPRT.png"
+  },
+  {
+    "nom": "FrameSlide",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/FrameSlide.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/FrameSlide.SLDPRT.png"
+  },
+  {
+    "nom": "frameSlide4",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/frameSlide4.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/frameSlide4.SLDPRT.png"
+  },
+  {
+    "nom": "frameSlide5",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/frameSlide5.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/frameSlide5.SLDPRT.png"
+  },
+  {
+    "nom": "frameSlide6",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/frameSlide6.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/frameSlide6.SLDPRT.png"
+  },
+  {
+    "nom": "frameSlide7",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/frameSlide7.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/frameSlide7.SLDPRT.png"
+  },
+  {
+    "nom": "frameSlidev2",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/frameSlidev2.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/frameSlidev2.SLDPRT.png"
+  },
+  {
+    "nom": "long",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/long.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/long.SLDPRT.png"
+  },
+  {
+    "nom": "plexiglasse",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/plexiglasse.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/plexiglasse.SLDPRT.png"
+  },
+  {
+    "nom": "PlexiglassFramev1",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/Frame",
+    "fichier": "cad/DuenderMG/Custom/Frame/PlexiglassFramev1.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/Frame/PlexiglassFramev1.SLDPRT.png"
+  },
+  {
+    "nom": "n1",
+    "type": "Pièce",
+    "dossier": "DuenderMG/Custom/nbase",
+    "fichier": "cad/DuenderMG/Custom/nbase/n1.SLDPRT",
+    "apercu": "cad/apercus/DuenderMG/Custom/nbase/n1.SLDPRT.png"
+  }
+]

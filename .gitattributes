@@ -1,0 +1,21 @@
+# Fins de ligne : les scripts et configs tournent sous Linux, même s'ils sont édités sous Windows
+* text=auto
+*.sh   text eol=lf
+*.cfg  text eol=lf
+*.py   text eol=lf
+*.ps1  text eol=crlf
+
+# Fichiers binaires de CAO -> Git LFS (Git ne garde qu'un pointeur dans l'historique)
+*.sldprt filter=lfs diff=lfs merge=lfs -text
+*.SLDPRT filter=lfs diff=lfs merge=lfs -text
+*.sldasm filter=lfs diff=lfs merge=lfs -text
+*.SLDASM filter=lfs diff=lfs merge=lfs -text
+*.slddrw filter=lfs diff=lfs merge=lfs -text
+*.SLDDRW filter=lfs diff=lfs merge=lfs -text
+*.3mf    filter=lfs diff=lfs merge=lfs -text
+
+# Échange et images : Git normal, pour que GitHub et Claude Code les lisent directement
+*.step -text -diff
+*.stl  -text -diff
+*.png  binary
+*.jpg  binary
