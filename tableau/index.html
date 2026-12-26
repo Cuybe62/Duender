@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src https: data:; connect-src https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>DUENDER — Tableau</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="barre">
+  <h1>DUENDER</h1>
+  <nav role="tablist" aria-label="Sections">
+    <button role="tab" id="onglet-tableau" aria-controls="vue-tableau" aria-selected="true">Tableau</button>
+    <button role="tab" id="onglet-decisions" aria-controls="vue-decisions" aria-selected="false">Décisions</button>
+    <button role="tab" id="onglet-pieces" aria-controls="vue-pieces" aria-selected="false">Pièces</button>
+  </nav>
+  <div class="outils">
+    <input type="search" id="recherche" placeholder="Chercher…" aria-label="Chercher">
+    <select id="filtre-zone" aria-label="Filtrer par zone"><option value="">Toutes les zones</option></select>
+    <button id="actualiser">Actualiser</button>
+    <button id="connexion">Activer l'édition</button>
+  </div>
+</header>
+<p id="message" role="status" hidden></p>
+<main>
+  <section id="vue-tableau" role="tabpanel" aria-labelledby="onglet-tableau"><div id="colonnes" class="colonnes"></div></section>
+  <section id="vue-decisions" role="tabpanel" aria-labelledby="onglet-decisions" hidden><div id="decisions" class="grille"></div></section>
+  <section id="vue-pieces" role="tabpanel" aria-labelledby="onglet-pieces" hidden><div id="pieces"></div></section>
+</main>
+
+<dialog id="carte" aria-labelledby="carte-titre">
+  <div class="carte-tete">
+    <h2 id="carte-titre"></h2>
+    <button id="carte-fermer" aria-label="Fermer">✕</button>
+  </div>
+  <div class="carte-actions">
+    <label>Colonne <select id="carte-colonne"></select></label>
+    <a id="carte-photo" class="bouton" target="_blank" rel="noopener">Ajouter une image</a>
+    <a id="carte-github" class="bouton" target="_blank" rel="noopener">Modifier sur GitHub</a>
+  </div>
+  <div id="carte-corps" class="texte"></div>
+  <form id="carte-commenter" hidden>
+    <label for="carte-commentaire">Ajouter de l'information</label>
+    <textarea id="carte-commentaire" rows="3" required></textarea>
+    <button class="principal">Ajouter à la carte</button>
+  </form>
+</dialog>
+
+<dialog id="jeton" aria-labelledby="jeton-titre">
+  <form id="jeton-form">
+    <h2 id="jeton-titre">Activer l'édition</h2>
+    <p>Pour glisser les cartes, cocher des tâches et ajouter de l'information ici, crée un jeton GitHub à portée réduite (fine-grained token) :</p>
+    <ol>
+      <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Ouvre la page de création</a></li>
+      <li>Repository access : <b>Only select repositories</b> → Duender</li>
+      <li>Permissions : <b>Issues → Read and write</b>, rien d'autre</li>
+    </ol>
+    <p>Il reste dans ce navigateur seulement. Ne l'utilise pas sur un ordinateur partagé.</p>
+    <label for="jeton-valeur">Jeton</label>
+    <input type="password" id="jeton-valeur" autocomplete="off">
+    <div class="rangee">
+      <button type="button" id="jeton-annuler">Annuler</button>
+      <button class="principal">Activer</button>
+    </div>
+  </form>
+</dialog>
+<script src="coeur.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

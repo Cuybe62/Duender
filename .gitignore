@@ -1,0 +1,23 @@
+# Fichiers temporaires de SolidWorks (créés quand une pièce est ouverte)
+~$*
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+
+# --- Modèles de tiers (dépôt PUBLIC) ------------------------------------
+# Le modèle Duender d'origine, MedusaHC, Voron, Sherpa, McMaster, etc. ont
+# leurs propres licences. Tu peux garder TOUT DuenderMG ici pour que tes
+# assemblages s'ouvrent : Git ne publie que tes pièces (Custom/).
+# Dépôt rendu privé, ou licences vérifiées ? Supprime ces 3 lignes.
+cad/DuenderMG/*
+!cad/DuenderMG/Custom/
+cad/**/comerciale/

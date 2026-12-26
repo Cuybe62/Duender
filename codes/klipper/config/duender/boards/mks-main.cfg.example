@@ -1,0 +1,23 @@
+# =====================================================================
+#  GABARIT — Carte MKS (carte principale future : X, Y, extrudeur…)
+#  1. Identifier le modèle exact (inscrit sur la carte) :
+#       MKS Robin Nano V3.x  → config/generic-mks-robin-nano-v3.cfg
+#       MKS SGen L V1/V2     → config/generic-mks-sgenl.cfg
+#       MKS Robin E3/E3D     → config/generic-mks-robin-e3.cfg
+#     (fichiers du dépôt Klipper, dans ~/klipper/config/)
+#  2. Copier les broches de ce fichier ici en ajoutant le préfixe main:
+#     ex. step_pin: PE3  →  step_pin: main:PE3
+#  3. Renommer en mks-main.cfg et l'inclure dans printer.cfg.
+#
+#  Les cartes MKS 32 bits se flashent par CARTE SD (fichier .bin
+#  renommé selon le modèle — voir l'en-tête du fichier Klipper).
+# =====================================================================
+
+[mcu main]
+serial: /dev/serial/by-id/REMPLACER   # les puces STM32 ont un n° de série → by-id OK
+
+# Exemple de forme seulement — broches à remplacer :
+#[stepper_x]
+#step_pin: main:???
+#dir_pin: main:???
+#enable_pin: !main:???
