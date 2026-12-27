@@ -101,3 +101,35 @@ Statuts : `En vigueur` · `À valider` · `Reportée` · `Remplacée par D-xxx`
 - **Date** : 2026-12-26
 - **Pourquoi** : Olivier a déjà 6 rails MGN9H, donc 3 pour X/Y et 3 pour Z. Les vis T8 déplacent le plateau, les rails le guident. Rails de 300 mm et chariots MGN9H (longs) confirmés par Olivier. À concevoir : attache des chariots au plateau.
 - **Cartes** : #5
+
+## D-015 — Plancher : deux profilés d'Ender-3 et pièces en PETG, sans acrylique
+
+- **Statut** : En vigueur (profilés installés ; six plaques en PETG modélisées, à valider : [stl/plancher](../stl/plancher/README.md))
+- **Date** : 2026-12-27
+- **Pourquoi** : la feuille d'acrylique prévue sous le plateau demandait une découpe trop précise.
+- **Cartes** : #12
+
+## D-016 — Arrière fermé en acrylique, électronique derrière sur rails DIN
+
+- **Statut** : À valider (principe demandé par Olivier ; montage, espace de 30 mm et deux rails proposés par Claude)
+- **Date** : 2026-12-27
+- **Pourquoi** : fermer la chambre et garder l'électronique à l'extérieur (D-006). La feuille de 305 × 305 mm est montée sans découpe, par-dessus les équerres du bas. Détails : [stl/arriere](../stl/arriere/README.md).
+- **Cartes** : #12, #24
+
+## D-017 — Base surélevée : deux alimentations d'Ender-3 et un tiroir sous l'imprimante
+
+- **Statut** : À valider (disposition, structure en PETG, pieds réglables et coussinets choisis par Olivier ; détails proposés par Claude)
+- **Date** : 2026-12-27
+- **Pourquoi** : libérer les rails DIN de l'arrière et ranger les outils d'entretien, sans changer les pièces installées. Les pieds blancs sont remplacés par des pieds réglables. Détails : [stl/base](../stl/base/README.md).
+- **Cartes** : à créer
+
+## D-018 — Un seul câble secteur ; le Beelink alimenté par une des deux alimentations 24 V
+
+- **Statut** : À valider (un seul câble et Beelink sur une des deux alimentations demandés par Olivier ; répartition, convertisseur et protections proposés par Claude ; rien n'est câblé)
+- **Date** : 2026-12-27
+- **Pourquoi** : brancher et faire fonctionner toute l'imprimante avec un seul câble au mur. Le 120 V se sépare vers les deux alimentations de D-017.
+- **Répartition proposée** : `PSU24` pour les cartes, les moteurs, la buse et le Beelink (12 V, par un convertisseur 24 V → 12 V fixe, par exemple Mean Well DDR-60G-12) ; `PSU24B` pour le lit chauffant seul. Les V+ ne sont jamais reliés ensemble.
+- **Conséquence** : l'interrupteur coupe aussi le Beelink, donc éteindre Debian avant.
+- **Solution de rechange** : multiprise certifiée dans la base, avec les blocs d'origine.
+- **Détails** : [connexions.md](connexions.md), P-04 à P-10 et C-11 à C-13.
+- **Cartes** : à créer
