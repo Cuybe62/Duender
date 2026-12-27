@@ -30,3 +30,13 @@ Remplace `frameSlide4`, dont le bord du haut (77,5 mm) n'entrait pas. Espace mes
 - Vis M5 de ce côté déplacée de 4,5 mm : à 7,3 mm du bord.
 - `frameSlide4` n'est pas modifiée, car `frameSlide5` en dépend peut-être. Elle est supprimée (suppressed) dans `60-Enceinte.SLDASM`.
 - Dans le CAD, il reste un vide de 4,7 mm devant `frameSlide5`. Sur la machine, le profilé fait 330 mm, les pièces des bouts sont au ras et `frameSlide5` touche la pièce arrière (Olivier, 2026-12-27). Au moins une pièce imprimée est donc plus longue que le CAD : laquelle, **à mesurer**.
+
+
+# long-haut-128mm (remplace long-haut)
+
+**État** : modélisée, dimensions et maillage vérifiés dans le CAD. Imprimée ; Olivier confirme que ça fonctionne (2026-12-27).
+
+- Espace mesuré par Olivier le 2026-12-27, avec `long-bas` déjà imprimée : **128,73 mm**. Longueur : **128,2 mm**, donc 0,53 mm de jeu au total.
+- Allongée de 10,8 mm vers le haut. Section inchangée : 40,8 × 7 mm.
+- Vis M5 : à 24,9 mm du bas (inchangée) et à 42,5 mm du haut (déplacée avec le bout). Entraxe : 60,8 mm au lieu de 50.
+- `long-haut` n'est pas modifiée. La nouvelle pièce n'est pas insérée dans `60-Enceinte.SLDASM` : l'espace y est de 117,6 mm, elle chevaucherait `FramePlexiglass3`. La cause de l'écart de 11,1 mm avec la machine reste **à mesurer**.

@@ -18,7 +18,7 @@ L'acrylique de 305 × 305 mm n'est pas découpé : il passe par-dessus les éque
 
 | Pièce | Qté | Boîte (mm) | Orientation, sans support |
 |---|---|---|---|
-| cadre-lateral | 4 | 40 × 149.4 × 14 | debout sur le long chant, rainure vers le haut |
+| cadre-lateral | 4 | 40 × 149.4 × 14 | debout sur le long chant, **rainure vers le bas** (pont de 3,6 mm ; vers le haut, la fenêtre ferait un pont de 75 mm) |
 | entretoise-rail | 4 | 40 × 75 × 40 | sur le côté, bout ouvert de la rainure en T vers le haut |
 | cale-bas-droite | 1 | 144.6 × 84 × 7 | face plane (côté cadre) |
 | cale-bas-gauche | 1 | 144.6 × 84 × 7 | face plane (côté cadre) |
@@ -26,6 +26,8 @@ L'acrylique de 305 × 305 mm n'est pas découpé : il passe par-dessus les éque
 | bride-haut | 2 | 112 × 32 × 16.6 | face des lamages (extérieur) |
 
 Droite et gauche : vues de l'avant de l'imprimante (X positif = droite).
+
+STL corrigés le 2026-12-27 : il manquait une face plane à `cadre-lateral`, aux deux cales et aux deux brides. Elle a été refermée sans toucher au reste ; les maillages sont maintenant fermés. Cause de l'export incomplet : inconnue.
 
 ## Visserie (seulement celle en main)
 
