@@ -1,6 +1,6 @@
 # CAO SolidWorks
 
-**Ouvre toujours `DuenderMG/Duender.SLDASM`** : c'est l'assemblage général. Il ne contient que les sept sous-systèmes, tous placés sur la même origine.
+**Ouvre toujours `DuenderMG/Duender.SLDASM`** : c'est l'assemblage général. Il contient les sept sous-systèmes, plus `Custom/Arriere/arriere.SLDASM` (dos et rails DIN), `Custom/Base/base.SLDASM` (alimentations, tiroir, pieds) et `Custom/Plancher/plancher.SLDASM` (plancher en PETG et ses deux profilés 4040), tous placés sur la même origine.
 
 ```
 DuenderMG/
